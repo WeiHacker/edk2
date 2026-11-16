@@ -1,0 +1,37 @@
+## @file
+#  Parse the ACPI BGRT and display its BMP image through GOP.
+#
+#  Copyright (c) 2026, Student. All rights reserved.<BR>
+#
+#  SPDX-License-Identifier: BSD-2-Clause-Patent
+#
+##
+
+[Defines]
+  INF_VERSION                    = 1.30
+  BASE_NAME                      = BIOSHomeWork1
+  FILE_GUID                      = 24044817-f8f6-4b6c-a962-72aca446bd03
+  MODULE_TYPE                    = UEFI_APPLICATION
+  VERSION_STRING                 = 1.0
+  ENTRY_POINT                    = UefiMain
+
+[Sources]
+  BIOSHomeWork1.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+  MdeModulePkg/MdeModulePkg.dec
+
+[LibraryClasses]
+  BaseLib
+  BmpSupportLib
+  MemoryAllocationLib
+  UefiApplicationEntryPoint
+  UefiBootServicesTableLib
+  UefiLib
+
+[Guids]
+  gEfiAcpi20TableGuid              ## CONSUMES ## SystemTable
+
+[Protocols]
+  gEfiGraphicsOutputProtocolGuid   ## CONSUMES

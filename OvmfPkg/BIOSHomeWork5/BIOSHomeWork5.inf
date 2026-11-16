@@ -1,0 +1,28 @@
+## @file
+#  SMBIOS Type 0 through Type 3 parser application.
+#
+#  Copyright (c) 2026, Student. All rights reserved.<BR>
+#  SPDX-License-Identifier: BSD-2-Clause-Patent
+#
+##
+
+[Defines]
+  INF_VERSION                    = 1.30
+  BASE_NAME                      = BIOSHomeWork5
+  FILE_GUID                      = 6f9072a1-cc24-4d89-a593-997b254b1bd6
+  MODULE_TYPE                    = UEFI_APPLICATION
+  VERSION_STRING                 = 1.0
+  ENTRY_POINT                    = UefiMain
+
+[Sources]
+  BIOSHomeWork5.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+
+[LibraryClasses]
+  UefiApplicationEntryPoint
+  UefiLib
+
+[Guids]
+  gEfiSmbiosTableGuid    ## CONSUMES ## SystemTable

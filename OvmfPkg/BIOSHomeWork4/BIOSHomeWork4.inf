@@ -1,0 +1,29 @@
+## @file
+#  ACPI XSDT, FACP, and MCFG parser application.
+#
+#  Copyright (c) 2026, Student. All rights reserved.<BR>
+#  SPDX-License-Identifier: BSD-2-Clause-Patent
+#
+##
+
+[Defines]
+  INF_VERSION                    = 1.30
+  BASE_NAME                      = BIOSHomeWork4
+  FILE_GUID                      = e1b1aa20-285b-48c0-9522-8f5fb7dc7134
+  MODULE_TYPE                    = UEFI_APPLICATION
+  VERSION_STRING                 = 1.0
+  ENTRY_POINT                    = UefiMain
+
+[Sources]
+  BIOSHomeWork4.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+
+[LibraryClasses]
+  BaseLib
+  UefiApplicationEntryPoint
+  UefiLib
+
+[Guids]
+  gEfiAcpi20TableGuid    ## CONSUMES ## SystemTable

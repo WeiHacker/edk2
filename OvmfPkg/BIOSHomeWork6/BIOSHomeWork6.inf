@@ -1,0 +1,29 @@
+## @file
+#  UEFI boot device list application.
+#
+#  Copyright (c) 2026, Student. All rights reserved.<BR>
+#  SPDX-License-Identifier: BSD-2-Clause-Patent
+#
+##
+
+[Defines]
+  INF_VERSION                    = 1.30
+  BASE_NAME                      = BIOSHomeWork6
+  FILE_GUID                      = 1dca0c41-b645-4237-936c-39a540109218
+  MODULE_TYPE                    = UEFI_APPLICATION
+  VERSION_STRING                 = 1.0
+  ENTRY_POINT                    = UefiMain
+
+[Sources]
+  BIOSHomeWork6.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+  MdeModulePkg/MdeModulePkg.dec
+
+[LibraryClasses]
+  DevicePathLib
+  MemoryAllocationLib
+  UefiApplicationEntryPoint
+  UefiBootManagerLib
+  UefiLib

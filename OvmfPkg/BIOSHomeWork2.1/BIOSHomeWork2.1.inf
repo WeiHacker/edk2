@@ -1,0 +1,36 @@
+## @file
+#  UEFI driver list application.
+#
+#  Copyright (c) 2026, Student. All rights reserved.<BR>
+#
+#  SPDX-License-Identifier: BSD-2-Clause-Patent
+#
+##
+
+[Defines]
+  INF_VERSION                    = 1.30
+  BASE_NAME                      = BIOSHomeWork2.1
+  FILE_GUID                      = fef5aa4b-0e34-422f-a36b-43952203011e
+  MODULE_TYPE                    = UEFI_APPLICATION
+  VERSION_STRING                 = 1.0
+  ENTRY_POINT                    = UefiMain
+
+[Sources]
+  BIOSHomeWork2.1.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+
+[LibraryClasses]
+  DevicePathLib
+  MemoryAllocationLib
+  UefiApplicationEntryPoint
+  UefiBootServicesTableLib
+  UefiLib
+
+[Protocols]
+  gEfiComponentNameProtocolGuid    ## SOMETIMES_CONSUMES
+  gEfiComponentName2ProtocolGuid   ## SOMETIMES_CONSUMES
+  gEfiDriverBindingProtocolGuid    ## CONSUMES
+  gEfiFirmwareVolume2ProtocolGuid  ## SOMETIMES_CONSUMES
+  gEfiLoadedImageProtocolGuid      ## CONSUMES

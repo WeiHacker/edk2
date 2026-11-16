@@ -1,0 +1,34 @@
+## @file
+#  UEFI device tree application.
+#
+#  Copyright (c) 2026, Student. All rights reserved.<BR>
+#
+#  SPDX-License-Identifier: BSD-2-Clause-Patent
+#
+##
+
+[Defines]
+  INF_VERSION                    = 1.30
+  BASE_NAME                      = BIOSHomeWork2.2
+  FILE_GUID                      = e495a8e1-3c27-4c65-86e4-e05d8bf11e7a
+  MODULE_TYPE                    = UEFI_APPLICATION
+  VERSION_STRING                 = 1.0
+  ENTRY_POINT                    = UefiMain
+
+[Sources]
+  BIOSHomeWork2.2.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+
+[LibraryClasses]
+  MemoryAllocationLib
+  UefiApplicationEntryPoint
+  UefiBootServicesTableLib
+  UefiLib
+
+[Protocols]
+  gEfiDevicePathProtocolGuid       ## CONSUMES
+  gEfiDriverBindingProtocolGuid    ## SOMETIMES_CONSUMES
+  gEfiLoadedImageProtocolGuid      ## SOMETIMES_CONSUMES
+  gEfiShellProtocolGuid            ## CONSUMES
